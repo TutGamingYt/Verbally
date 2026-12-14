@@ -1,0 +1,212 @@
+
+# ==========================================
+# NACIONALES COLOMBIA 🇨🇴
+# ==========================================
+#EXTINF:-1 tvg-name="Caracol TV" group-title="Nacionales Colombia 🇨🇴",Caracol TV
+http://209.14.98.47:8000/play/CanalCaracol/index.m3u8?hls
+#EXTINF:-1 tvg-name="RCN" group-title="Nacionales Colombia 🇨🇴",Canal RCN
+http://190.61.42.218:9000/play/a0a2/index.m3u8
+#EXTINF:-1 tvg-name="Canal 1" group-title="Nacionales Colombia 🇨🇴",Canal Uno
+http://190.61.42.218:9000/play/a04u/index.m3u8
+#EXTINF:-1 tvg-name="Citytv" group-title="Nacionales Colombia 🇨🇴",City TV
+http://190.61.42.218:9000/play/a074/index.m3u8
+#EXTINF:-1 tvg-name="Senal Colombia" group-title="Nacionales Colombia 🇨🇴",Señal Colombia
+http://190.61.42.218:9000/play/a04s/index.m3u8
+#EXTINF:-1 tvg-name="Canal Capital" group-title="Nacionales Colombia 🇨🇴",Canal Capital
+http://190.61.42.218:9000/play/a075/index.m3u8
+#EXTINF:-1 tvg-name="Canal Institucional" group-title="Nacionales Colombia 🇨🇴",Canal Institucional
+http://190.61.42.218:9000/play/a04t/index.m3u8
+#EXTINF:-1 tvg-name="Canal TRO" group-title="Nacionales Colombia 🇨🇴",Canal TRO
+http://190.61.42.218:9000/play/a072/index.m3u8
+#EXTINF:-1 tvg-name="Teleantioquia" group-title="Nacionales Colombia 🇨🇴",Teleantioquia
+http://190.61.42.218:9000/play/a06g/index.m3u8
+#EXTINF:-1 tvg-name="Telecafe" group-title="Nacionales Colombia 🇨🇴",Telecafé
+http://190.61.42.218:9000/play/a01z/index.m3u8
+#EXTINF:-1 tvg-name="Telecaribe" group-title="Nacionales Colombia 🇨🇴",Telecaribe
+http://190.61.42.218:9000/play/a01y/index.m3u8
+#EXTINF:-1 tvg-name="Telepacifico" group-title="Nacionales Colombia 🇨🇴",Telepacífico
+http://190.61.42.218:9000/play/a01t/index.m3u8
+#EXTINF:-1 tvg-name="Telemedellin" group-title="Nacionales Colombia 🇨🇴",Telemedellín
+http://190.61.42.218:9000/play/a07k/index.m3u8
+#EXTINF:-1 tvg-name="Canal Trece" group-title="Nacionales Colombia 🇨🇴",Canal 13 / Trece
+http://209.14.98.47:8000/play/a0ve/index.m3u8?hls
+#EXTINF:-1 tvg-name="El Tiempo Television" group-title="Nacionales Colombia 🇨🇴",Canal El Tiempo
+http://190.61.46.92:8009/play/a0fo/index.m3u8
+#EXTINF:-1 tvg-name="NTN24" group-title="Nacionales Colombia 🇨🇴",NTN24
+http://190.61.42.218:9000/play/a0aq/index.m3u8
+#EXTINF:-1 tvg-name="RCN Novelas" group-title="Nacionales Colombia 🇨🇴",RCN Novelas
+http://190.61.42.218:9000/play/a07c/index.m3u8
+#EXTINF:-1 tvg-name="La Kalle" group-title="Nacionales Colombia 🇨🇴",LA KALLE
+http://190.61.42.218:9000/play/a04j/index.m3u8
+#EXTINF:-1 tvg-name="Canal del Congreso" group-title="Nacionales Colombia 🇨🇴",Canal del Congreso
+http://190.61.42.218:9000/play/a07j/index.m3u8
+
+# ==========================================
+# ⚽ DEPORTES 🏆
+# ==========================================
+#EXTINF:-1 tvg-name="DSPORTS" group-title="⚽ DEPORTES 🏆",DSPORTS
+http://190.61.42.218:9000/play/a0a9/index.m3u8
+#EXTINF:-1 tvg-id="DSports" tvg-name="DSports +" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/09/DSportsM%C3%A1s.png" group-title="Deportes",DSports+
+http://190.108.83.69:8000/play/a05w/index.m3u8
+#EXTINF:-1 tvg-name="ESPN" group-title="⚽ DEPORTES 🏆",ESPN
+http://190.61.42.218:9000/play/a05t/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 2" group-title="⚽ DEPORTES 🏆",ESPN 2
+http://190.61.42.218:9000/play/a05n/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 3" group-title="⚽ DEPORTES 🏆",ESPN 3
+http://190.61.42.218:9000/play/a061/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 4" group-title="⚽ DEPORTES 🏆",ESPN 4
+http://190.61.42.218:9000/play/a07f/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 5" group-title="⚽ DEPORTES 🏆",ESPN 5
+http://190.61.42.218:9000/play/a082/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 6" group-title="⚽ DEPORTES 🏆",ESPN 6
+http://190.61.42.218:9000/play/a062/index.m3u8
+#EXTINF:-1 tvg-name="ESPN 7" group-title="⚽ DEPORTES 🏆",ESPN 7
+http://190.61.42.218:9000/play/a01j/index.m3u8
+#EXTINF:-1 tvg-name="Win Sports Premium" group-title="⚽ DEPORTES 🏆",Win Sports+
+http://190.61.42.218:9000/play/a01s/index.m3u8
+#EXTINF:-1 tvg-name="Win Sports" group-title="⚽ DEPORTES 🏆",Win Sports Básica
+http://190.61.42.218:9000/play/a084/index.m3u8
+#EXTINF:-1 tvg-name="TyC Sports" group-title="⚽ DEPORTES 🏆",TyC Sports
+http://190.61.42.218:9000/play/a047/index.m3u8
+#EXTINF:-1 tvg-name="TNT Sports" group-title="⚽ DEPORTES 🏆",TNT Sports Premium
+http://209.14.98.47:8000/play/a0x5/index.m3u8?hls
+#EXTINF:-1 tvg-name="Golf Channel" group-title="⚽ DEPORTES 🏆",Golf Channel
+http://209.14.98.47:8000/play/a0u4/index.m3u8?hls
+
+# ==========================================
+# TV CABLE / VARIADADES 📡
+# ==========================================
+#EXTINF:-1 tvg-name="A&E" group-title="Tv Cable 📡",A&E
+http://190.61.42.218:9000/play/a058/index.m3u8
+#EXTINF:-1 tvg-name="AMC" group-title="Tv Cable 📡",AMC
+http://190.61.42.218:9000/play/a069/index.m3u8
+#EXTINF:-1 tvg-id="ch_104" tvg-name="AMC SERIES HD" group-title="TV",AMC SERIES HD
+http://24.152.42.29:8000/play/a06r/index.m3u8?hls
+#EXTINF:-1 tvg-name="AXN" group-title="Tv Cable 📡",AXN
+http://190.61.42.218:9000/play/a005/index.m3u8
+#EXTINF:-1 tvg-name="Adult Swim" group-title="Tv Cable 📡",Adult Swim
+http://190.61.42.218:9000/play/a06r/index.m3u8
+#EXTINF:-1 tvg-name="Animal Planet" group-title="Tv Cable 📡",Animal Planet
+http://190.61.42.218:9000/play/a07x/index.m3u8
+#EXTINF:-1 tvg-name="America TV" group-title="Tv Cable 📡",America TV
+http://190.61.46.92:8009/play/a09d/index.m3u8
+#EXTINF:-1 tvg-name="Baby TV" group-title="Tv Cable 📡",Baby TV
+http://190.61.42.218:9000/play/a08a/index.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network" group-title="Tv Cable 📡",Cartoon Network
+http://190.61.42.218:9000/play/a08b/index.m3u8
+#EXTINF:-1 tvg-name="Cartoonito" group-title="Tv Cable 📡",Cartoonito
+http://190.61.42.218:9000/play/a05r/index.m3u8
+#EXTINF:-1 tvg-name="Cinecanal" group-title="Tv Cable 📡",Cinecanal
+http://190.61.42.218:9000/play/a06j/index.m3u8
+#EXTINF:-1 tvg-name="Cinemax" group-title="Tv Cable 📡",Cinemax
+http://190.61.42.218:9000/play/a01q/index.m3u8
+#EXTINF:-1 tvg-name="CNN en Espanol" group-title="Tv Cable 📡",CNN en Español
+http://190.61.42.218:9000/play/a00t/index.m3u8
+#EXTINF:-1 tvg-name="Comedy Central" group-title="Tv Cable 📡",Comedy Central
+http://190.90.71.103:8000/play/a0at/index.m3u8
+#EXTINF:-1 tvg-name="DHE" group-title="Tv Cable 📡",DHE
+http://190.61.46.92:8009/play/a0c9/index.m3u8
+#EXTINF:-1 tvg-name="De Pelicula" group-title="Tv Cable 📡",De Película
+http://190.61.42.218:9000/play/a080/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel" group-title="Tv Cable 📡",Discovery Channel
+http://190.61.42.218:9000/play/a05k/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Kids" group-title="Tv Cable 📡",Discovery Kids
+http://190.61.42.218:9000/play/a00s/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Science" group-title="Tv Cable 📡",Discovery Science
+http://190.61.42.218:9000/play/a00h/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Turbo" group-title="Tv Cable 📡",Discovery Turbo
+http://190.61.42.218:9000/play/a01v/index.m3u8
+#EXTINF:-1 tvg-name="Disney Channel" group-title="Tv Cable 📡",Disney Channel
+http://190.61.46.92:8009/play/a0ex/index.m3u8
+#EXTINF:-1 tvg-name="Disney Junior" group-title="Tv Cable 📡",Disney Jr.
+http://190.61.42.218:9000/play/a00z/index.m3u8
+#EXTINF:-1 tvg-id="ch_100" tvg-name="ENT FAMILY" group-title="TV",ENT FAMILY
+https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-name="E! Entertainment" group-title="Tv Cable 📡",E! Entertainment TV
+http://190.61.42.218:9000/play/a019/index.m3u8
+#EXTINF:-1 tvg-name="El Gourmet" group-title="Tv Cable 📡",El Gourmet
+http://190.61.42.218:9000/play/a0as/index.m3u8
+#EXTINF:-1 tvg-name="Europa Europa" group-title="Tv Cable 📡",Europa Europa
+http://190.61.42.218:9000/play/a08d/index.m3u8
+#EXTINF:-1 tvg-name="FX" group-title="Tv Cable 📡",FX
+http://190.61.42.218:9000/play/a044/index.m3u8
+#EXTINF:-1 tvg-name="Food Network" group-title="Tv Cable 📡",Food Network
+http://190.61.42.218:9000/play/a00j/index.m3u8
+#EXTINF:-1 tvg-name="HBO" group-title="Tv Cable 📡",HBO
+http://190.61.42.218:9000/play/a049/index.m3u8
+#EXTINF:-1 tvg-name="HBO2" group-title="Tv Cable 📡",HBO 2
+http://190.61.42.218:9000/play/a00v/index.m3u8
+#EXTINF:-1 tvg-name="HBO Family" group-title="Tv Cable 📡",HBO Family
+http://190.61.42.218:9000/play/a02s/index.m3u8
+#EXTINF:-1 tvg-name="HBO Pop" group-title="Tv Cable 📡",HBO POP
+http://190.61.42.218:9000/play/a01n/index.m3u8
+#EXTINF:-1 tvg-name="HBO Xtreme" group-title="Tv Cable 📡",HBO Xtreme
+http://190.61.42.218:9000/play/a00x/index.m3u8
+#EXTINF:-1 tvg-name="HGTV" group-title="Tv Cable 📡",HGTV / Discovery HGTV
+http://190.61.42.218:9000/play/a05p/index.m3u8
+#EXTINF:-1 tvg-name="History" group-title="Tv Cable 📡",History Channel
+http://190.61.42.218:9000/play/a05b/index.m3u8
+#EXTINF:-1 tvg-name="History 2" group-title="Tv Cable 📡",History 2
+http://190.61.46.92:8009/play/a0fd/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Home & Health" group-title="Tv Cable 📡",Home & Health
+http://190.61.42.218:9000/play/a00u/index.m3u8
+#EXTINF:-1 tvg-name="HTV" group-title="Tv Cable 📡",HTV
+http://190.61.42.218:9000/play/a0ax/index.m3u8
+#EXTINF:-1 tvg-name="Investigation Discovery" group-title="Tv Cable 📡",ID
+http://190.61.42.218:9000/play/a04h/index.m3u8
+#EXTINF:-1  tvg-id="IeanJesusEcuador.ec" tvg-logo="https://i.imgur.com/TyckDSV.png" group-title="Religious",IeanJesus Ecuador (720p)
+https://cloud37.ecuatel.com/iglesia2020/Stream1/playlist.m3u8
+#EXTINF:-1 tvg-name="Las Estrellas Internacional" group-title="Tv Cable 📡",Las Estrellas
+http://190.61.42.218:9000/play/a09t/index.m3u8
+#EXTINF:-1 tvg-name="Lifetime" group-title="Tv Cable 📡",Lifetime
+http://190.61.42.218:9000/play/a0c0/index.m3u8
+#EXTINF:-1 tvg-id="ch_110" tvg-name="MULTIPREMIER HD" group-title="TV",MULTIPREMIER HD
+http://24.152.42.29:8000/play/a06v/index.m3u8?hls
+#EXTINF:-1 tvg-name="MTV" group-title="Tv Cable 📡",MTV
+http://209.14.98.47:8000/play/a0u8/index.m3u8
+#EXTINF:-1 tvg-name="National Geographic" group-title="Tv Cable 📡",Nat Geo
+http://190.61.42.218:9000/play/a07y/index.m3u8
+#EXTINF:-1 tvg-name="Golden Edge" group-title="Tv Cable 📡",Golden Edge
+http://38.211.119.30:50002/play/a0fd/index.m3u8u?hls
+#EXTINF:-1 tvg-name="Nickelodeon" group-title="Tv Cable 📡",Nickelodeon
+http://190.61.42.218:9000/play/a02n/index.m3u8
+#EXTINF:-1 tvg-name="Pasiones" group-title="Tv Cable 📡",Pasiones
+http://190.61.42.218:9000/play/a05x/index.m3u8
+#EXTINF:-1 tvg-name="Sony Channel" group-title="Tv Cable 📡",Sony Channel
+http://190.61.46.92:8009/play/a0cb/index.m3u8
+#EXTINF:-1 tvg-name="Space" group-title="Tv Cable 📡",Space
+http://190.61.42.218:9000/play/a05l/index.m3u8
+#EXTINF:-1 tvg-name="Star Channel" group-title="Tv Cable 📡",Star Channel
+http://190.61.42.218:9000/play/a07t/index.m3u8
+#EXTINF:-1 tvg-name="Studio Universal" group-title="Tv Cable 📡",Studio Universal
+http://190.61.46.92:8009/play/a0ce/index.m3u8
+#EXTINF:-1 tvg-name="TCM" group-title="Tv Cable 📡",TCM
+http://190.61.42.218:9000/play/a00l/index.m3u8
+#EXTINF:-1 tvg-name="TLC" group-title="Tv Cable 📡",TLC
+http://190.61.42.218:9000/play/a01g/index.m3u8
+#EXTINF:-1 tvg-name="TNT" group-title="Tv Cable 📡",TNT
+http://190.61.42.218:9000/play/a060/index.m3u8
+#EXTINF:-1 tvg-name="TNT Novelas" group-title="Tv Cable 📡",TNT Novelas
+http://190.61.42.218:9000/play/a07d/index.m3u8
+#EXTINF:-1 tvg-name="TNT Series" group-title="Tv Cable 📡",TNT Series
+http://190.61.42.218:9000/play/a022/index.m3u8
+#EXTINF:-1 tvg-name="Telemundo Internacional" group-title="Tv Cable 📡",Telemundo
+http://190.61.42.218:9000/play/a01l/index.m3u8
+#EXTINF:-1 tvg-name="TLNovelas" group-title="Tv Cable 📡",Tlnovelas
+http://190.61.42.218:9000/play/a00k/index.m3u8
+#EXTINF:-1 tvg-name="Tooncast" group-title="Tv Cable 📡",Tooncast
+http://190.61.42.218:9000/play/a06i/index.m3u8
+#EXTINF:-1 tvg-name="Universal TV" group-title="Tv Cable 📡",Universal Channel
+http://190.61.42.218:9000/play/a00g/index.m3u8
+#EXTINF:-1 tvg-name="USA Network" group-title="Tv Cable 📡",USA Network
+http://190.61.42.218:9000/play/a00r/index.m3u8
+#EXTINF:-1 tvg-name="Warner Channel" group-title="Tv Cable 📡",Warner TV
+http://190.61.42.218:9000/play/a04d/index.m3u8
+#EXTINF:-1 group-title="Tv Cable 5📡",Sony Movies
+http://38.211.119.30:50002/play/a0g4/index.m3u8u?hls
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="🎬 | CINE PREMIUM HD - SD" tvg-logo="https://i.ibb.co/nrrvNBf/PREMIEER.png",CINE | GOLDEN PREMIER  HD
+http://miotv.cc:8080/live/RESTREAMCRUEL/T7464747/187221.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="🎬 | CINE PREMIUM HD - SD" tvg-logo="https://i.ibb.co/64P8bHR/paramountsd.png",CINE | PARAMOUNT CHANEL SD
+http://miotv.cc:8080/live/RESTREAMCRUEL/T7464747/187225.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" group-title="🎬 | CINE PREMIUM HD - SD" tvg-logo="https://i.ibb.co/bRgXjbs/CINELATINO.png",CINE | CINE LATINO
+http://miotv.cc:8080/live/RESTREAMCRUEL/T7464747/187229.m3u8
